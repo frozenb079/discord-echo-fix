@@ -1,0 +1,10 @@
+# окружение и сборка
+.venv/
+__pycache__/
+build/
+dist/
+
+# личное: настройки, журналы, записи голоса
+settings.toml
+echofix.log*
+recordings/
