@@ -38,6 +38,9 @@
   повторный запуск не создаёт вторую копию; подмена файлов при пересборке — разрыв ~8 с.
 - ECHO-12 Публичный репозиторий https://github.com/frozenb079/discord-echo-fix: код, модель (Apache-2.0, `models/LICENSE`),
   уши, README. Не выкладываются (`.gitignore`): записи голоса, журналы, `settings.toml`, `.venv`, `dist`.
+- ECHO-13 Лицензия GPL-3.0 (`LICENSE`, из-за pedalboard), exe в Releases: v1.0.0 —
+  `echofix-1.0.0-windows-x64.zip`, собран из чистой копии тега (без чужих настроек и журналов), в архиве
+  LICENSE, README и лицензия модели.
 
 ## Как проверять
 

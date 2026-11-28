@@ -9,6 +9,8 @@ Windows-программа (Python 3.14, `.venv`), разработка из WSL
 Пересборка (pyinstaller 6.22.3), exe может работать: `.venv\Scripts\python.exe -m PyInstaller echofix.spec --noconfirm
 --distpath build\dist --workpath build\work` → остановить echofix.exe → заменить `echofix.exe` и `_internal` в `dist\echofix`
 из `build\dist\echofix` → запустить `echofix.exe --hidden` → удалить `build\`. Разрыв звука ~8 с.
+Релиз: тег `vX.Y.Z` → сборка из чистого worktree на теге (`.worktrees/`, без `settings.toml` и журналов) →
+zip `echofix-X.Y.Z-windows-x64.zip` → GitHub Release. Лицензия GPL-3.0: исходники тега = исходники exe.
 
 Файлы: `echofix.py` — движок и консоль; `voice.py` — студийная цепочка; `settings.py` — переключатели;
 `tray.py` — фон, трей, окно; `art.py` + `art/ears.json` — ASCII-графика (генератор `tools/make_ears.py`);

@@ -24,7 +24,7 @@ tray.icon_image(tray.ICON["ok"], 256).save(ico, sizes=[(s, s) for s in (16, 24, 
 a = Analysis(
     ["tray.py"],
     pathex=[str(ROOT)],
-    datas=[("models/dfn3_streaming.onnx", "models"), ("art/ears.json", "art")],
+    datas=[("models/dfn3_streaming.onnx", "models"), ("models/LICENSE", "models"), ("art/ears.json", "art")],
     binaries=collect_dynamic_libs("livekit"),  # livekit_ffi.dll ищется через importlib.resources внутри пакета
     hiddenimports=["livekit.rtc.resources"],
 )
@@ -32,6 +32,8 @@ pyz = PYZ(a.pure)
 exe = EXE(pyz, a.scripts, [], exclude_binaries=True, name="echofix", console=False, icon=str(ico), upx=False)
 coll = COLLECT(exe, a.binaries, a.datas, name="echofix", upx=False)
 
+for name in ("LICENSE", "README.md"):  # GPL-3.0: лицензия и описание рядом с программой
+    shutil.copy2(ROOT / name, DIST / name)
 for name, data in kept.items():
     (DIST / name).write_bytes(data)
 if "settings.toml" not in kept and (ROOT / "settings.toml").exists():
