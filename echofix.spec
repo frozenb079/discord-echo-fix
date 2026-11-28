@@ -32,7 +32,7 @@ pyz = PYZ(a.pure)
 exe = EXE(pyz, a.scripts, [], exclude_binaries=True, name="echofix", console=False, icon=str(ico), upx=False)
 coll = COLLECT(exe, a.binaries, a.datas, name="echofix", upx=False)
 
-for name in ("LICENSE", "README.md"):  # GPL-3.0: лицензия и описание рядом с программой
+for name in ("LICENSE", "README.md", "README.ru.md"):  # GPL-3.0: лицензия и описание рядом с программой
     shutil.copy2(ROOT / name, DIST / name)
 for name, data in kept.items():
     (DIST / name).write_bytes(data)

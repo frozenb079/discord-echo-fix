@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">echofix</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3ddc84"/>
+      <stop offset="1" stop-color="#1d874c"/>
+    </linearGradient>
+  </defs>
+  <circle cx="128" cy="128" r="124" fill="url(#bg)"/>
+  <g fill="none" stroke="#fff" stroke-linecap="round" stroke-width="12">
+    <!-- голос: ближняя волна яркая, эхо дальше — гаснет -->
+    <path d="M180 74a62 62 0 0 1 0 68M76 74a62 62 0 0 0 0 68" stroke-opacity=".9"/>
+    <path d="M200 56a88 88 0 0 1 0 104M56 56a88 88 0 0 0 0 104" stroke-opacity=".35"/>
+    <!-- микрофон: дужка, ножка, подставка -->
+    <path d="M90 128a38 38 0 0 0 76 0M128 166v22M104 188h48"/>
+  </g>
+  <rect x="108" y="58" width="40" height="80" rx="20" fill="#fff"/>
+</svg>

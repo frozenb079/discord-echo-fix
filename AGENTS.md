@@ -16,6 +16,8 @@ zip `echofix-X.Y.Z-windows-x64.zip` → GitHub Release. Лицензия GPL-3.0
 `tray.py` — фон, трей, окно; `art.py` + `art/ears.json` — ASCII-графика (генератор `tools/make_ears.py`);
 `models/dfn3_streaming.onnx` — шумодав (sha256 в `requirements.txt`); `echofix.spec` — сборка exe;
 `start.bat` — запуск из исходников; `tools/cushion_check.py` — подбор запаса звука по ритму микрофона.
+README двуязычный: `README.md` (англ.) и `README.ru.md` — правка одного требует той же правки другого; логотип и скриншоты —
+`docs/media/` (`logo.svg` вручную, остальное — `tools/readme_media.py`, пересоздавать после изменений окна).
 
 ## Частые ошибки
 
